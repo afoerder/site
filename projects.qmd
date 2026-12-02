@@ -74,7 +74,7 @@ page-layout: full
       Your browser does not support embedded video.
     </video>
     <p class="figcaption">TYXN Labeler, the annotation tool I built to produce the
-    junction training set. Code released with the paper.</p>
+    junction training set. Code released on <a href="https://zenodo.org/records/24482600">Zenodo</a>.</p>
 
     <p class="caveat">The classification method and pilot deployment have been
     accepted at JGR: Machine Learning and Computation (first submitted April 2026,
@@ -85,7 +85,7 @@ page-layout: full
     leakage problem between the training and evaluation splits; I found it, and the
     full eight-method model stack was rebuilt and re-evaluated on clean data.</p>
 
-    <p class="links"><span>Code released on acceptance</span></p>
+    <p class="links"><a href="https://zenodo.org/records/24482600">Code on Zenodo</a></p>
     <span class="entry-label">Accepted · scale-up in progress</span>
   </div>
 
