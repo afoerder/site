@@ -127,7 +127,7 @@ page-layout: full
       them by hand is not an option. I built an AI vision pipeline that detects
       and classifies martian crack junctions, validated on a subset of HiRISE scenes
       and scaling next to the martian mid-latitudes.</p>
-      <span class="card-status">Under review · scale-up in progress</span>
+      <span class="card-status">Accepted · scale-up in progress</span>
     </div>
 
     <div class="card">
@@ -162,7 +162,7 @@ page-layout: full
   <div class="section-head">Selected publications</div>
 
   <div class="pub">
-    <span class="venue">Under review · JGR Machine Learning and Computation</span>
+    <span class="venue">Accepted · JGR Machine Learning and Computation</span>
     <div class="cite">Foerder, A. B., Magocs, B. L., Thomson, B. J., and Bhidya, H.
     Toward planet-wide paleoclimate mapping on Mars by detecting and classifying fracture junctions with deep learning.</div>
   </div>
